@@ -54,7 +54,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
-    "unpdf": "^2.1.0"
+    "unpdf": "^3.1.0"
   },
   "devDependencies": {
     "playwright": "^1.62.1"
